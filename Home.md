@@ -2,7 +2,7 @@
 
 ### Overview
 
-Welcome to the Plasma-Arc project wiki! This repository contains all the information you need to get started with our exciting WebGPU-based project. Plasma-Arc aims to leverage the power of WebGPU for high-performance graphics and compute tasks, pushing the boundaries of what's possible in web-based graphics applications.
+Welcome to the **Plasma-Arc** project wiki! This repository contains all the information you need to get started with our exciting WebGPU-based project. Plasma-Arc aims to leverage the power of WebGPU for high-performance graphics and compute tasks, pushing the boundaries of what's possible in web-based graphics applications. Here, you'll find details about our goals, architecture, how to contribute, and much more.
 
 ### Sections
 
@@ -14,6 +14,7 @@ Welcome to the Plasma-Arc project wiki! This repository contains all the informa
 - [Recent Developments](#recent-developments)
 - [Contributing](#contributing)
 - [Resources](#resources)
+- [Contact](#contact)
 
 ---
 
@@ -65,7 +66,7 @@ We use **msdf-atlas-gen by Chlumsky** to generate the SDF font atlas for our pro
      ```
    - Move the generated assets to your project’s `assets/fonts` directory.
 
-Detailed instructions can be found in the [Generating SDF Font Atlas](generating-sdf-font-atlas.md) page.
+Detailed instructions can be found in the [Font Atlas Guide](font-atlas-guide.md) page.
 
 ---
 
@@ -80,7 +81,7 @@ To integrate the SDF font atlas into our WebGPU setup:
 5. **Pipeline Configuration**: Configure the render pipeline.
 6. **Text Rendering Function**: Implement the function to render text.
 
-For more details, refer to the [Integrating SDF Font Atlas into WebGPU](integrating-sdf-font-atlas-into-webgpu.md) page.
+For more details, refer to the [Font Atlas Guide](font-atlas-guide.md) page.
 
 ---
 
@@ -110,7 +111,12 @@ For detailed information and code examples, please refer to the [Recent Developm
 
 ### Contributing
 
-We welcome contributions to the Plasma-Arc project! Please read our [Contributing Guidelines](contributing.md) for more information on how to get involved.
+We welcome contributions to the Plasma-Arc project! Here’s how you can get involved:
+- **Report Issues**: Found a bug? Open an issue and help us squash it.
+- **Suggest Features**: Have an idea for a new feature? Let us know by opening a feature request.
+- **Submit Pull Requests**: Want to contribute code? Fork the repository, make your changes, and submit a pull request.
+
+Please read our [Contributing Guidelines](contributing.md) for more information on how to get involved.
 
 ---
 
@@ -119,3 +125,11 @@ We welcome contributions to the Plasma-Arc project! Please read our [Contributin
 - **WebGPU Documentation**: [WebGPU](https://gpuweb.github.io/)
 - **msdf-atlas-gen by Chlumsky**: [msdf-atlas-gen GitHub](https://github.com/Chlumsky/msdf-atlas-gen?tab=readme-ov-file)
 - **Additional Reading**: [Efficient 2D Signed Distance Field Generation on GPU](https://astiopin.github.io/2019/01/06/sdf-on-gpu.html)
+
+---
+
+### Contact
+
+For any questions or further discussion, feel free to reach out via our [contact page](link-to-contact-page).
+
+Thank you for being part of the Plasma-Arc community! Let's build something amazing together.
