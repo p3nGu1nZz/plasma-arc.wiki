@@ -1,3 +1,5 @@
+## SDF Font Atlas Generation Guide
+
 ### Overview
 
 This guide provides detailed instructions on generating a Signed Distance Field (SDF) font atlas using the `msdf-atlas-gen` tool by Chlumsky. This tool is well-suited for generating high-quality, scalable text rendering assets. The guide will cover everything from selecting a font to integrating the generated assets into the WebGPU Plasma-Arc project.
